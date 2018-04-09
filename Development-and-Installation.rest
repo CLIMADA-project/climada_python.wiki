@@ -11,10 +11,11 @@ To clone it, you might want to use the `GitHub Desktop <https://desktop.github.c
 Developers with Unix
 ====================
 
-.. _anaconda:
-
 Install environment with Anaconda
 ---------------------------------
+
+.. _anaconda:
+
 1. **Anaconda**: Download or update to the latest version of `Anaconda <https://www.anaconda.com/>`_. Execute it.
 
 2. **Install dependencies**: In the *Environments* section, use the *Import* box to create a new virtual environment from a yml file. A dialogue box will ask you for the location of the file. Provide first the path of climada's ``environment.yml``. The default name of the environment, *climada_env*, appears. Click the *Import* button to start the installation.
@@ -40,10 +41,10 @@ Install environment with Miniconda
 Install environment with Pip
 ----------------------------
 
-.. _prereq:
-
 Pre-requisites
 ++++++++++++++
+
+.. _prereq:
 
 Following libraries need to be installed:
 
