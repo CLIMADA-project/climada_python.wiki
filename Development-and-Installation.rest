@@ -35,6 +35,8 @@ Install environment with Miniconda
     python3 unit_tests.py
     source deactivate
 
+  An OK will appear at the end of the execution.
+
 Install environment with Pip
 ----------------------------
 
