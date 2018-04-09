@@ -89,7 +89,7 @@ Installation
 Pre-requisites
 --------------
 
-See [Pre-requisites|pre-req].
+See [[Pre-requisites|pre-req]].
 
 Install climada package
 -----------------------
