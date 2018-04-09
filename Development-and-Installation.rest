@@ -1,6 +1,3 @@
-Development and Installation
-****************************
-
 Download
 ========
 Download or clone the GitHub repository `climada_python <https://github.com/davidnbresch/climada_python.git>`_.
