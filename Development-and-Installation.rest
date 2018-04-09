@@ -11,7 +11,7 @@ To clone it, you might want to use the `GitHub Desktop <https://desktop.github.c
 Developers with Unix
 ====================
 
-.. _ref_anaconda:
+.. _anaconda:
 
 Install environment with Anaconda
 ---------------------------------
@@ -80,7 +80,7 @@ Developers with Windows
 Install environment with Anaconda
 ---------------------------------
 
-See :ref:`ref_anaconda`.
+See anaconda_.
 
 
 Installation
@@ -89,7 +89,7 @@ Installation
 Pre-requisites
 --------------
 
-See 'Pre-requisites <prereq>'_.
+See prereq_.
 
 Install climada package
 -----------------------
