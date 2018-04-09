@@ -80,7 +80,7 @@ Developers with Windows
 Install environment with Anaconda
 ---------------------------------
 
-See Install environment with Anaconda_.
+See `Install environment with Anaconda`_.
 
 
 Package Installation
@@ -89,7 +89,7 @@ Package Installation
 Pre-requisites
 --------------
 
-See Pre-requisites_.
+See `Pre-requisites`_.
 
 Install climada package
 -----------------------
