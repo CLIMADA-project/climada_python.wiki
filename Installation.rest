@@ -8,10 +8,10 @@ To clone it, you might want to use the `GitHub Desktop <https://desktop.github.c
 Developers with Unix
 ====================
 
+.. _anaconda:
+
 Install environment with Anaconda
 ---------------------------------
-
-.. _anaconda:
 
 1. **Anaconda**: Download or update to the latest version of `Anaconda <https://www.anaconda.com/>`_. Execute it.
 
