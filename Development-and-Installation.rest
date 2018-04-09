@@ -40,7 +40,7 @@ Install environment with Miniconda
 Install environment with Pip
 ----------------------------
 
-.. _pre-req:
+.. _prereq:
 
 Pre-requisites
 ++++++++++++++
@@ -89,7 +89,7 @@ Installation
 Pre-requisites
 --------------
 
-See pre-req_.
+See prereq_.
 
 Install climada package
 -----------------------
