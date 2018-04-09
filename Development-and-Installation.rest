@@ -40,7 +40,7 @@ Install environment with Miniconda
 Install environment with Pip
 ----------------------------
 
-.. _prereq:
+.. prereq_:
 
 Pre-requisites
 ++++++++++++++
