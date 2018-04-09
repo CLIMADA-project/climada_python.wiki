@@ -55,3 +55,51 @@ Following libraries need to be installed:
 
 Install environment
 +++++++++++++++++++
+
+1. **Install dependencies**: The ``global-option`` can be used to specify the libraries and header files of the C packages GEOS and PROJ4, if they are not installed in the library path::
+
+    pip install --global-option=build_ext --global-option="-I/path_to/proj/4.9.3/x86_64/include/:/path_to/geos/3.5.0/x86_64/include/" --global-option="-L/path_to/proj/4.9.3/x86_64/lib/" -r requirements.txt
+
+  If you get any errors at this point, try to install Cartopy first and then the other requirements as follows::
+
+    pip install --global-option=build_ext --global-option="-I/path_to/proj/4.9.3/x86_64/include/:/path_to/geos/3.5.0/x86_64/include/" --global-option="-L/path_to/proj/4.9.3/x86_64/lib/" Cartopy
+    pip install -r requirements.txt
+
+  If you still get some problems at this point, consider using the Miniconda package manager to install Cartopy.
+
+2. **Test installation**: Execute the unit tests to ensure the installation has been successful as follows::
+
+    PYTHONPATH=. python3 unit_tests.py
+
+  An OK will appear at the end of the execution.
+
+
+Developers with Windows
+=======================
+
+Install environment with Anaconda
+---------------------------------
+
+See :ref:`ref_anaconda`.
+
+
+Installation
+============
+
+Pre-requisites
+--------------
+
+See :ref:`ref_pre_req`.
+
+Install climada package
+-----------------------
+
+1. **Install climada**: A distribution contained in the :file:`dist` folder is installed as follows::
+
+    pip install dist/climada-0.0.1.tar.gz
+
+2. **Test installation**: Execute the unit tests to ensure the installation has been successful::
+
+    PYTHONPATH=. python3 unit_tests.py
+
+  An OK will appear at the end of the execution.
