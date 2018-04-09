@@ -35,7 +35,7 @@ Install environment with Miniconda
     python3 unit_tests.py
     source deactivate
 
-  An OK will appear at the end of the execution.
+If the installation has been successful, an OK will appear at the end of the execution.
 
 Install environment with Pip
 ----------------------------
@@ -71,7 +71,7 @@ Install environment
 
     PYTHONPATH=. python3 unit_tests.py
 
-  An OK will appear at the end of the execution.
+If the installation has been successful, an OK will appear at the end of the execution.
 
 
 Developers with Windows
@@ -102,4 +102,4 @@ Install climada package
 
     PYTHONPATH=. python3 unit_tests.py
 
-  An OK will appear at the end of the execution.
+If the installation has been successful, an OK will appear at the end of the execution.
