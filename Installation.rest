@@ -40,10 +40,10 @@ If the installation has been successful, an OK will appear at the end of the exe
 Install environment with Pip
 ----------------------------
 
+.. _Pre-requisites:
+
 Pre-requisites
 ++++++++++++++
-
-.. _Pre-requisites:
 
 Following libraries need to be installed:
 
