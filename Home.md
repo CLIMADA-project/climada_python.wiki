@@ -1,1 +1,1 @@
-[[Development and Installation]]
+[[Installation]]
