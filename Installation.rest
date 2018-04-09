@@ -83,8 +83,8 @@ Install environment with Anaconda
 See anaconda_.
 
 
-Installation
-============
+Package Installation
+====================
 
 Pre-requisites
 --------------
