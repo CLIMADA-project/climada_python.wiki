@@ -2,4 +2,4 @@ Follow the [[Installation|https://github.com/davidnbresch/climada_python/blob/ma
 
 ### Content
 * [Features](Features)
-* [Developer Board](../Developer-Board)
+* [Developer Board](Developer-Board)
