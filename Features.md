@@ -1,6 +1,7 @@
 | Hazards | State | Feature Branch |
 | --- | --- | --- |
 | Bush Fire                    | under development | |
+| Heat / Health                    | under development | |
 | AG Drought                   | | |
 | Drought                      | | |
 | Flood                        | | |
