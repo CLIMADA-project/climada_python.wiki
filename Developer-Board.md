@@ -6,4 +6,4 @@
 | Gabriela Aznar Siguan| <ul><li> core climada / tropical cyclones / bush fire <br> <li> economics of climate adaptation / impact based warnings <br> <li> impact analysis tailored to Switzerland </ul>|
 | David N. Bresch | <ul><li> physical risk (work with UK banks, ClimateWise, etc.)</ul> |
 | Samuel Eberenz| <ul><li> tropical cyclone hazard (TC) / impact function calibration <br> <li> agricultural drought <br> <li> low flow / water scarcity </ul>|
-| Inga Sauer| <ul><li> Flood (RF) / ISIMIP data input for river floods (improved in branch pik_merge) <br> <li> flood trend <br> <li> estimation for regional past changes in flood risk </ul>|
+| Inga Sauer| <ul><li> Flood (RF) / ISIMIP data input for river floods (improved in branch pik_merge) <br> <li> flood trend/estimation for regional past changes in flood risk </ul>|
