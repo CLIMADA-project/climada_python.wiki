@@ -4,8 +4,8 @@
 | Heat / Health                | under development | |
 | Agricultural Drought (based on ISIMIP data) | under development | ag_drought |
 | Drought (based on SPEI data) | discontinued | drought |
-| Flood                        | | |
-| Flood Trend                  | | pikfl |
+| Flood                        | under development | pik-merge |
+| Flood Trend                  | under development | pikfl |
 | Isimip Data                  | | |
 | Landslide                    | under development | landslide |
 | Low Flow (based on ISIMIP data)| under development | low_flow |
