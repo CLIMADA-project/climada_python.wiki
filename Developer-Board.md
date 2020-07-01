@@ -6,5 +6,6 @@
 | David N. Bresch | <ul><li> physical risk (work with UK banks, ClimateWise, etc.)</ul> |
 | Samuel Eberenz| <ul><li> tropical cyclone hazard (TC) / impact function calibration <br> <li> agricultural drought <br> <li> low flow / water scarcity </ul>|
 | Inga Sauer| <ul><li> Flood (RF) / ISIMIP data input for river floods (improved in branch pik_merge) <br> <li> flood trend/estimation for regional past changes in flood risk </ul>|
+| Thomas Vogt| <ul><li> tropical cyclone (TC) surge hazard and impact function calibration <li> new data and models for storm surge modeling <li> global and future impacts of tropical cyclones under climate change </ul>|
 | Samuel Lüthi| <ul><li> Bush Fire </ul>|
 | Emanuel Schmid | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases</ul> |
