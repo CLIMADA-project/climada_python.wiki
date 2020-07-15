@@ -3,3 +3,4 @@ Follow the [[Installation|https://github.com/CLIMADA-project/climada_python/blob
 ### Content
 * [Features](Features)
 * [Developer Board](Developer-Board)
+* [Upcoming Releases](Upcoming-Releases)
