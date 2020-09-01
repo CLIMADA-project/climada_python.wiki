@@ -11,4 +11,4 @@
 | Emanuel Schmid | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases <li> data api</ul> | ✅ |
 | Simona Meiler| <ul><li> tropical cyclone (TC) wind hazard model comparison <li> TC sub-hazards (details tbd) </ul>| ✅ |
 | Chahan Kropf| <ul><li> maintenance of the code base |
-| Alessio Ciullo| <ul><li> tropical cyclone hazard (TC) </ul>| ✅ |
+| Alessio Ciullo| <ul><li> tropical cyclone hazard (TC) |
