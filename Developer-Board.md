@@ -9,6 +9,6 @@
 | Thomas Vogt| <ul><li> tropical cyclone (TC) surge hazard and impact function calibration <li> new data and models for storm surge modeling <li> global and future impacts of tropical cyclones under climate change </ul>| |
 | Samuel Lüthi| <ul><li> Bush Fire </ul>| |
 | Emanuel Schmid | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases <li> data api</ul> | ✅ |
-| Simona Meiler| <ul><li> tropical cyclone (TC) wind hazard model comparison <li> TC sub-hazards (details tbd) </ul>| ✅ |
+| Simona Meiler| <ul><li> tropical cyclone (TC) wind hazard model comparison <li> TC sub-hazards (details tbd) </ul>|  |
 | Chahan Kropf| <ul><li> maintenance of the code base |
 | Alessio Ciullo| <ul><li> tropical cyclone hazard (TC) |
