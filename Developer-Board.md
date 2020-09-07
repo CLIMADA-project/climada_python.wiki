@@ -1,6 +1,6 @@
 | contributor | working on | reviewer |
 | --- | --- | --- |
-| Emanuel Schmid (Repository manager) | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases <li> data api</ul> | ✅ |
+| Emanuel Schmid <br>(Repository manager) | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases <li> data api</ul> | ✅ |
 | Chahan Kropf| <ul><li> maintenance of the code base |
 | Thomas Röösli| <ul><li> extratropical cyclones / winter windstorm in Europe<br> <li> impact based warnings / impact forecast</ul>| |
 | Tobias Geiger| <ul><li> heat-related health impacts / mortality <br> <li> impact based warnings / impact forecast <br> <li> impact analysis tailored to Germany (Germany specific high-res exposure) </ul>| |
