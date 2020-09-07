@@ -2,11 +2,10 @@
 | --- | --- | --- |
 | Emanuel Schmid <br>(Repository manager) | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases <li> data api</ul> | ✅ |
 | Chahan Kropf <br> (Developer team manager) | <ul><li> maintenance of the code base |
-| David Bresch <br> (Repository owner) | <ul><li> CLIMADA legacy <br> <li>Strategic development <br> <li>Funding </ul>|
+| David N. Bresch <br> (Repository owner) | <ul><li> CLIMADA legacy <br> <li> <li> physical risk (work with UK banks, ClimateWise, etc.)<br><li>Strategic development <br> <li>Funding </ul>|
 | Thomas Röösli| <ul><li> extratropical cyclones / winter windstorm in Europe<br> <li> impact based warnings / impact forecast</ul>| |
 | Tobias Geiger| <ul><li> heat-related health impacts / mortality <br> <li> impact based warnings / impact forecast <br> <li> impact analysis tailored to Germany (Germany specific high-res exposure) </ul>| |
 | Gabriela Aznar Siguan| <ul><li> core climada / tropical cyclones / bush fire <br> <li> economics of climate adaptation / impact based warnings <br> <li> impact analysis tailored to Switzerland </ul>| |
-| David N. Bresch | <ul><li> physical risk (work with UK banks, ClimateWise, etc.)</ul> | |
 | Samuel Eberenz| <ul><li> tropical cyclone hazard (TC) / impact function calibration <br> <li> agricultural drought <br> <li> low flow / water scarcity </ul>| |
 | Inga Sauer| <ul><li> Flood (RF) / ISIMIP data input for river floods (improved in branch pik_merge) <br> <li> flood trend/estimation for regional past changes in flood risk </ul>| |
 | Thomas Vogt| <ul><li> tropical cyclone (TC) surge hazard and impact function calibration <li> new data and models for storm surge modeling <li> global and future impacts of tropical cyclones under climate change </ul>| |
