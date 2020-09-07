@@ -1,7 +1,8 @@
 | contributor | working on | reviewer |
 | --- | --- | --- |
 | Emanuel Schmid <br>(Repository manager) | <ul><li> maintenance of the code base<br> <li> integration tests<br> <li> master branch, releases <li> data api</ul> | ✅ |
-| Chahan Kropf| <ul><li> maintenance of the code base |
+| Chahan Kropf <br> (Developer team manager) | <ul><li> maintenance of the code base |
+| David Bresch <br> (Repository owner) | <ul><li> CLIMADA legacy <br> Strategic development <br> Funding |
 | Thomas Röösli| <ul><li> extratropical cyclones / winter windstorm in Europe<br> <li> impact based warnings / impact forecast</ul>| |
 | Tobias Geiger| <ul><li> heat-related health impacts / mortality <br> <li> impact based warnings / impact forecast <br> <li> impact analysis tailored to Germany (Germany specific high-res exposure) </ul>| |
 | Gabriela Aznar Siguan| <ul><li> core climada / tropical cyclones / bush fire <br> <li> economics of climate adaptation / impact based warnings <br> <li> impact analysis tailored to Switzerland </ul>| |
@@ -11,5 +12,4 @@
 | Thomas Vogt| <ul><li> tropical cyclone (TC) surge hazard and impact function calibration <li> new data and models for storm surge modeling <li> global and future impacts of tropical cyclones under climate change </ul>| |
 | Samuel Lüthi| <ul><li> Bush Fire </ul>| |
 | Simona Meiler| <ul><li> tropical cyclone (TC) wind hazard model comparison <li> TC sub-hazards (details tbd) </ul>|  |
-
 | Alessio Ciullo| <ul><li> tropical cyclone hazard (TC) |
