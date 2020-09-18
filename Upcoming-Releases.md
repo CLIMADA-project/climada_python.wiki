@@ -10,6 +10,8 @@ Many external dependencies had to be updated or added, among others:
 - _matplotlib-base_:3.2.2 matching _matplotlib_:3.2.2 
 - _rasterio_: 1.1.5
 - _geopandas_: 0.6.1
+- _xarray_: 0.12.1 > 0.13.0
+- _netcdf4_: 1.4.2
 
 **new features**:
 * module _river_flood_
@@ -19,3 +21,9 @@ Many external dependencies had to be updated or added, among others:
 * class _climada.entity.impact_funcs.trop_cyclone.IFSTropCyclone_: regionally calibrated impact function set for TC wind (based on [Eberenz et al.](https://doi.org/10.5194/nhess-2020-229), in review; c.f. [climada_papers](https://github.com/CLIMADA-project/climada_papers/tree/master/202005_tropical_cyclone_calibration))
 * class _climada.hazard.tc_tracks.TCTracks_: new fields `bounds` and `extent`, new method `subset`
 * class _climada.hazard.centroids.Centroids_: new method `from_geodataframe()`, new optional parameter `extent` in `select()`
+
+**minor changes**:
+* module _trop_cyclone_ :use statistical estimate as a fallback only if radius information is missing from the reported data
+* module _util.constants_ :add NATEARTH_CENTROIDS_150AS and NATEARTH_CENTROIDS_360AS datasets
+* module _util.coordinates_ : method _get_country_code_ has mapping of disputed areas to values above 900
+* _util.coordinates_ : new method _get_isimip_gridpoints_
