@@ -3,10 +3,13 @@
 
 **changed environment**
 
-Many external dependencies had to be updated, among others:
+Many external dependencies had to be updated or added, among others:
 - _numpy_: 1.16 > 1.19
 - _pandas_: 0.24 > 1.0
 - _gdal_: 2.3 > 3.0
+- _matplotlib-base_:3.2.2 matching _matplotlib_:3.2.2 
+- _rasterio_: 1.1.5
+- _geopandas_: 0.6.1
 
 **new features**:
 * module _river_flood_
