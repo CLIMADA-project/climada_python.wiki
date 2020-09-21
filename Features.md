@@ -16,4 +16,3 @@
 | &nbsp; &nbsp; Climate change | finished (simple) | main |
 | &nbsp; &nbsp; Surge          | available (simple)| main |
 | &nbsp; &nbsp; Rain           | to be migrated| |
-| Water Scarcity               | | |
