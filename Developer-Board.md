@@ -9,7 +9,7 @@
 | Samuel Eberenz| <ul><li> tropical cyclone hazard (TC) / impact function calibration <br> <li> agricultural drought: crop potential (CP) and relative cropyield (RC) <br> <li> low flow / water scarcity (LF) </ul>| no |
 | Inga Sauer| <ul><li> Flood (RF) / ISIMIP data input for river floods (improved in branch pik_merge) <br> <li> flood trend/estimation for regional past changes in flood risk </ul>| |
 | Thomas Vogt| <ul><li> tropical cyclone (TC) surge hazard and impact function calibration <li> new data and models for storm surge modeling <li> global and future impacts of tropical cyclones under climate change </ul>| |
-| Samuel Lüthi| <ul><li> Bush Fire </ul>| |
+| Samuel Lüthi| <ul><li> Bush Fire <li> tropical cyclone (TC) impact function calibration </ul>| |
 | Simona Meiler| <ul><li> tropical cyclone (TC) wind hazard model comparison <li> TC sub-hazards (details tbd) </ul>|  |
 | Alessio Ciullo| <ul><li> tropical cyclone hazard (TC) |
 | Chris Fairless| <ul><li> modelling social vulnerability<br> <li> economics of climate adaptation<br> <li> some experience with hazard for TCs, extratropical cyclones, wildfire, flood, SCS, earthquake, so happy to review code</ul> | ✅ |
