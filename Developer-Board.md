@@ -14,4 +14,5 @@
 | Alessio Ciullo| <ul><li> tropical cyclone hazard (TC) |✅ |
 | Chris Fairless| <ul><li> modelling social vulnerability<br> <li> economics of climate adaptation<br> <li> some experience with hazard for TCs, extratropical cyclones, wildfire, flood, SCS, earthquake, so happy to review code</ul> | ✅ |
 | Evelyn Mühlhofer| <ul><li> openstreetmap, landslides <br> <li> future: infrastructure network modelling (TBC)<br> <li> hazard modules: mostly on the user side </ul> | ✅ |
+| Pui Man (Mannie) Kam| <ul><li> River flood displacement <br> <li> Early-tropical cyclone (TC) displacement warning </ul> | ✅ |
 | Jan Hartman | <ul><li>Translated `storm_europe` Module from erstwhile MATLAB version</li><li>TC Risk Forecasting (Master's Thesis; check [this repo](https://github.com/mmyrte/tc-risk-forecast) for details on how I push output to a PostgreSQL/PostGIS database.)</li></ul> | rather not |
