@@ -1,6 +1,9 @@
 # v2.0.0
 **due date**: 2021-03-01
 
+**description**:
+With this release the increasing difficulties to set up a valid conda environment should be addressed.
+
 **changed environment**:
 * geopandas and all its dependencies up to date
 * other dependencies up to date
@@ -14,6 +17,9 @@
 
 # v2.1.0
 **due date**: 2021-04-01
+
+**description**:
+Contains recently developed modules and module updates.
 
 **changed environment**:
 * \-
