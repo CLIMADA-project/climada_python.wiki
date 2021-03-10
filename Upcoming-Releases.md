@@ -1,8 +1,9 @@
-# v2.0.0
+# v2.0.0 (beta)
 **due date**: 2021-03-01
 
 **description**:
 With this release the increasing difficulties to set up a valid conda environment should be addressed.
+It is expected that this release has issues and hoped that they can be identified and addressed soon.
 
 **changed environment**:
 * geopandas version up to 0.8 compatible
