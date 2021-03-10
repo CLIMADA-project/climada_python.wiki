@@ -7,6 +7,7 @@ It is expected that this release has issues and hoped that they can be identifie
 
 **changed environment**:
 * geopandas version up to 0.8 compatible
+* conda-forge is first choice channel now, because there were several issues with the default channel
 
 **major changes**:
 * `climada.entity.exposures.Exposures` restructured, unshackled from `GeoDataFrame` inheritance, uses composition instead.\
