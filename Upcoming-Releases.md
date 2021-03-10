@@ -5,15 +5,14 @@
 With this release the increasing difficulties to set up a valid conda environment should be addressed.
 
 **changed environment**:
-* geopandas and all its dependencies up to date
-* other dependencies up to date
-
-**new features**:
-* uncertainty
-* ?
+* geopandas version up to 0.8 compatible
 
 **major changes**:
-* `climada.entity.exposures.Exposures` restructured, unshackled from `GeoDataFrame` inheritance, uses composition instead.
+* `climada.entity.exposures.Exposures` restructured, unshackled from `GeoDataFrame` inheritance, uses composition instead.\
+  The `GeoDataFrame` data is now a property of the `Exposures` object: `exposure.gdf`.
+* The default crs, `climada.util.constants.DEF_CRS` is now `'EPSG:4326'`. It used to be `{'init': 'EPSG:4326'}`.\
+  This format is correctly interpreted by the `CRS.from_user_input` method of both packages, _rasterio_ and _pyproj_.
+* The crs format `{'init': '[source]:[id]'}` is not generally accepted anymore. In certain cases the crs have to be redefined to be compatible with climada 2.0.0.
 
 # v2.1.0
 **due date**: 2021-04-01
