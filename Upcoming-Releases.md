@@ -24,6 +24,7 @@ Contains recently developed modules and module updates.
 * \-
 
 **new features**
+* uncertainty
 * landslide
 * storm_eruope: include forecast functionality
 * isimip_crop: bug fix and code clean up
