@@ -1,5 +1,5 @@
 # v2.0.0 (beta)
-**due date**: 2021-03-01
+**due date**: 2021-03-11
 
 **description**:
 With this release the increasing difficulties to set up a valid conda environment should be addressed.
