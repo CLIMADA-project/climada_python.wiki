@@ -8,11 +8,18 @@ Contains recently developed modules and module updates.
 * \-
 
 **new features**
-* uncertainty
-* landslide
-* storm_eruope: include forecast functionality
+* Uncertainty
+* Landslide
+* Storm_eruope: include forecast functionality
 * isimip_crop: bug fix and code clean up: Restructuring of the method plot_comparing_maps in relative_cropyield hazard as a function (solves issue #112). Minor changes to fix bugs and update of parameters in crop_production.py: new conversion factors from tons to kcal KCAL_PER_TON based on Mueller et al. (2021, https://doi.org/10.1088/1748-9326/abd8fc)
 * ?
 
 **minor changes**
-* ?
+* New categorical plot utility function
+* License harmonisation
+* Error message to warn for change in the way items are accessed in Exposures() class.
+* Developers Guide updated
+* Main tutorials updated
+* Add figsize argument to all plotting function
+* Calibration of default tropical cyclones synthetic tracks generation
+* Addition of Logger level context manager
