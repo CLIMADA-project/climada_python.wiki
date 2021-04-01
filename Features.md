@@ -7,7 +7,7 @@
 | Flood                        | under development | pik_merge |
 | Flood Trend                  | under development | pikfl |
 | Isimip Data                  | | |
-| Landslide                    | under development | landslide |
+| Landslide                    | finished | main |
 | Low Flow (based on ISIMIP data)| finished (undocumented) | main |
 | Supply Chain                 | under development | supply_chain |
 | Storm Europe                 | finished | main|
