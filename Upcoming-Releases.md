@@ -17,8 +17,10 @@ Contains recently developed modules and module updates.
 * SupplyChain: module to conduct Input-Output modeling.
 
 **minor changes**
-* New utility functions: `geo_scatter_categorical`, `multibar_plot`, `value_to_monetary_unit`, `sig_dig`, `mapping_point2grid`, `mapping_grid2flattened`
-* Improved utility functions: `latlon_bounds` (performance), `read_raster_bounds`, `points_to_raster` (handling of antimeridian), 
+* Utility:
+  * Addition of Logger level context manager
+  * New functions: `geo_scatter_categorical`, `multibar_plot`, `value_to_monetary_unit`, `sig_dig`, `mapping_point2grid`, `mapping_grid2flattened`
+  * Improvedfunctions: `latlon_bounds` (performance), `read_raster_bounds`, `points_to_raster` (handling of antimeridian), 
 * License harmonisation
 * Error message to warn for change in the way items are accessed in Exposures() class.
 * Developers Guide updated
@@ -30,4 +32,3 @@ Contains recently developed modules and module updates.
   * Wind fields: improve overall performance, choose accuracy of distance metric for better performance or higher accuracy
   * Calibration of default parameters for synthetic tracks generation
 * Greatly improve performance of `Exposures.assign_centroids` function
-* Addition of Logger level context manager
