@@ -24,9 +24,10 @@ Contains recently developed modules and module updates.
 * Developers Guide updated
 * Main tutorials updated
 * Add figsize argument to all plotting function
-* Tropical cyclone track input from IBTrACS: rescale wind speeds of different agencies to 1-minute sustained winds, better control over agency choice and handling of missing values
-* Tropical cyclone track input from other sources: CHAZ (Lee et al. 2018), STORM (Bloemendaal et al. 2020)
-* Tropical cyclone wind field: improve overall performance, choose accuracy of distance metric for better performance or higher accuracy
-* Calibration of default tropical cyclones synthetic tracks generation
+* Tropical cyclones (TC):
+  * Track input from IBTrACS: rescale wind speeds of different agencies to 1-minute sustained winds, better control over agency choice and handling of missing values
+  * Track input from other sources: CHAZ (Lee et al. 2018), STORM (Bloemendaal et al. 2020)
+  * Wind fields: improve overall performance, choose accuracy of distance metric for better performance or higher accuracy
+  * Calibration of default parameters for synthetic tracks generation
 * Greatly improve performance of `Exposures.assign_centroids` function
 * Addition of Logger level context manager
