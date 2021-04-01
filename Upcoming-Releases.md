@@ -24,7 +24,7 @@ Contains recently developed modules and module updates.
 * Developers Guide updated
 * Main tutorials updated
 * Add figsize argument to all plotting function
-* Tropical cyclones (TC):
+* Tropical cyclone hazard:
   * Track input from IBTrACS: rescale wind speeds of different agencies to 1-minute sustained winds, better control over agency choice and handling of missing values
   * Track input from other sources: CHAZ (Lee et al. 2018), STORM (Bloemendaal et al. 2020)
   * Wind fields: improve overall performance, choose accuracy of distance metric for better performance or higher accuracy
