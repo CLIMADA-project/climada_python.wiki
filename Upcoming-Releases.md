@@ -6,8 +6,9 @@ Contains recently developed modules and module updates.
 
 **changed environment**:
 * ?
-**new features**
+
+**new features**:
 * ?
 
-**minor changes**
+**minor changes**:
 * ?
