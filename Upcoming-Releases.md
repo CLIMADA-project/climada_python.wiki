@@ -5,7 +5,7 @@
 Contains recently developed modules and module updates.
 
 **changed environment**:
-* pycountry (iso3166)
+* pycountry (<del>iso3166</del>)
 
 **new features**:
 * ?
