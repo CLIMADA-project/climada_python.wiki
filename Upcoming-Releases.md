@@ -12,5 +12,5 @@ Contains recently developed modules and module updates.
 
 **minor changes**:
 * Plots improved
-* Use pycountry instead of iso3166 for country code lookup
+* Using `pycountry` package instead of `iso3166` for country code lookup
 * ?
