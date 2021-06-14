@@ -8,6 +8,8 @@ Contains recently developed modules and module updates.
 * pycountry (<del>iso3166</del>)
 
 **new features**:
+* Universal country ISO code conversion function `country_to_iso` in `climada.util.coordinates`.
+* Select TC tracks from IBTrACS by genesis basin (`TCTracks.read_ibtracs_netcdf`).
 * ?
 
 **updated features**:
@@ -16,8 +18,6 @@ Contains recently developed modules and module updates.
 **minor changes**:
 * Plots improved
 * Using `pycountry` package instead of `iso3166` for country code lookup
-* Improved performance for Impact.select and TropCyclone
-* Universal country ISO code conversion function `country_to_iso` in `climada.util.coordinates`.
-* Select TC tracks from IBTrACS by genesis basin (`TCTracks.read_ibtracs_netcdf`).
+* Improved performance for `Impact.select` and `TropCyclone.set_from_tracks`.
 * Fix TC rainfield computation for tracks that don't have 1-hour time steps.
 * ?
