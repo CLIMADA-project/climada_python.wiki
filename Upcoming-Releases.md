@@ -10,6 +10,7 @@ Contains recently developed modules and module updates.
 **new features**:
 * Universal country ISO code conversion function `country_to_iso` in `climada.util.coordinates`.
 * Select TC tracks from IBTrACS by genesis basin (`TCTracks.read_ibtracs_netcdf`).
+* Initiate `CropProduction` exposures directly from netcdf files with yield and cultivated area data (`CropProduction.set_from_area_and_yield_nc4`, `CropProduction.set_from_spam_ray_mirca` (convenience wrapper))
 * ?
 
 **updated features**:
