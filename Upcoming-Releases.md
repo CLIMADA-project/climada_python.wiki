@@ -8,13 +8,19 @@ Contains recently developed modules and module updates.
 * pycountry (<del>iso3166</del>)
 
 **new features**:
-* Universal country ISO code conversion function `country_to_iso` in `climada.util.coordinates`.
 * Select TC tracks from IBTrACS by genesis basin (`TCTracks.read_ibtracs_netcdf`).
 * Initiate `CropProduction` exposures directly from netcdf files with yield and cultivated area data (`CropProduction.set_from_area_and_yield_nc4`, `CropProduction.set_from_spam_ray_mirca` (convenience wrapper)).
-* Reproject 2D np.ndarray to be aligned to a reference grid (`util.coordinates.align_raster_data`).
+* Init `LitPop` exposures for custom geographic shapes with methods `LitPop.set_custom_shape` and `LitPop.set_custom_shape_from_countries`
+* Init population or nightlight exposures with convenience wrappers `LitPop.set_population` and `LitPop.set_nightlights`
+* Universal country ISO code conversion function `country_to_iso` in `climada.util.coordinates`.
+* Reproject 2D np.ndarray to be aligned to a reference grid with `align_raster_data` in `util.coordinates`.
+* Mask array with given shapes with `mask_raster_with_geometry` in `util.coordinates`.
 * ?
 
 **updated features**:
+* climada.entity.exposures.litpop.litpop (<del>climada.entity.exposures.litpop</del>)
+* climada.entity.exposures.litpop.nightlight (<del>climada.entity.exposures.nightlight</del>)
+* climada.entity.exposures.litpop.gpw_population (<del>climada.entity.exposures.gpw_import</del>)
 * yearsets module: update of variable names; a sampling vector (2D array) replaced the sampling dictionary; the same event cannot occur more than once in the same year; the user can specify lam (the number of years around which the Poisson distribution is centered); simplification of the function compute_imp_per_year (former compute_annual_impacts); simplification of wrapper functions (split into two wrapper functions depending on whether a sampling_vect needs to be generated or is provided)
 
 **minor changes**:
