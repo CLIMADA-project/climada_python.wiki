@@ -25,7 +25,7 @@ Contains recently developed modules and module updates.
 
 **minor changes**:
 * Plots improved
-* Using `pycountry` package instead of `iso3166` for country code lookup
+* Using `pycountry` package instead of `iso3166` for across modules.
 * Improved performance for `Impact.select` and `TropCyclone.set_from_tracks`.
 * Fix TC rainfield computation for tracks that don't have 1-hour time steps.
 * ?
