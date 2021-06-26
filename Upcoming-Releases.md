@@ -9,12 +9,14 @@ Contains recently developed modules and module updates.
 
 **new features**:
 * Select TC tracks from IBTrACS by genesis basin (`TCTracks.read_ibtracs_netcdf`).
+* Discard single-point TC tracks from IBTrACS (`TCTracks.read_ibtracs_netcdf`).
 * Initiate `CropProduction` exposures directly from netcdf files with yield and cultivated area data (`CropProduction.set_from_area_and_yield_nc4`, `CropProduction.set_from_spam_ray_mirca` (convenience wrapper)).
 * Init `LitPop` exposures for custom geographic shapes with methods `LitPop.set_custom_shape` and `LitPop.set_custom_shape_from_countries`
 * Init population or nightlight exposures with convenience wrappers `LitPop.set_population` and `LitPop.set_nightlights`
 * Universal country ISO code conversion function `country_to_iso` in `climada.util.coordinates`.
 * Reproject 2D np.ndarray to be aligned to a reference grid with `align_raster_data` in `util.coordinates`.
 * Mask array with given shapes with `mask_raster_with_geometry` in `util.coordinates`.
+* Tropical Cyclone random walk: Ability to use global,pre-calculated landfall decay parameters (`use_global_decay_params=True` in `calc_perturbed_trajectories`, set as default).
 * ?
 
 **updated features**:
@@ -28,4 +30,6 @@ Contains recently developed modules and module updates.
 * Using `pycountry` package instead of `iso3166` for across modules.
 * Improved performance for `Impact.select` and `TropCyclone.set_from_tracks`.
 * Fix TC rainfield computation for tracks that don't have 1-hour time steps.
+* Cutting off TC tracks moving outside of [-70,+70] degrees latitude in synthetic tracks.
+* Bug fixes to TC random walk (`calc_perturbed_trajectories`) related to landfall decay.
 * ?
