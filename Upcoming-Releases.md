@@ -17,6 +17,7 @@ Contains recently developed modules and module updates.
 * Reproject 2D np.ndarray to be aligned to a reference grid with `align_raster_data` in `util.coordinates`.
 * Mask array with given shapes with `mask_raster_with_geometry` in `util.coordinates`.
 * Tropical Cyclone random walk: Ability to use global,pre-calculated landfall decay parameters (`use_global_decay_params=True` in `calc_perturbed_trajectories`, set as default).
+* Add second-order sensitivity index plot
 * ?
 
 **updated features**:
@@ -32,4 +33,5 @@ Contains recently developed modules and module updates.
 * Fix TC rainfield computation for tracks that don't have 1-hour time steps.
 * Cutting off TC tracks moving outside of [-70,+70] degrees latitude in synthetic tracks.
 * Bug fixes to TC random walk (`calc_perturbed_trajectories`) related to landfall decay.
+* Improve plots in the uncertainty module.
 * ?
