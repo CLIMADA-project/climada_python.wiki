@@ -21,10 +21,11 @@ Contains recently developed modules and module updates.
 * ?
 
 **updated features**:
-* litpop:
+* `litpop`:
    * climada.entity.exposures.litpop.litpop (<del>climada.entity.exposures.litpop</del>)
    * climada.entity.exposures.litpop.nightlight (<del>climada.entity.exposures.nightlight</del>)
    * climada.entity.exposures.litpop.gpw_population (<del>climada.entity.exposures.gpw_import</del>)
+   * code of `litpop` module has been completely revised and performance of `LitPop.set_*` methods improved.
    * import call remains the same:, e.g. `from climada.entity import litpop`
 * yearsets module: update of variable names; a sampling vector (2D array) replaced the sampling dictionary; the same event cannot occur more than once in the same year; the user can specify lam (the number of years around which the Poisson distribution is centered); simplification of the function compute_imp_per_year (former compute_annual_impacts); simplification of wrapper functions (split into two wrapper functions depending on whether a sampling_vect needs to be generated or is provided)
 
