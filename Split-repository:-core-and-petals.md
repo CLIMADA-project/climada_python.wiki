@@ -16,7 +16,7 @@ Transition plan
    This is not critical in terms of coordination, there shouldn't be any side effects on the feature branches, a simple merge without conflicts can be expected.
 
 For steps 1 to 5 there will by a single responsible developer (Emanuel), for step 6 the contribution of all developers is requested.
-We will call for a development freeze starting on July 19 until 1 to 5 are done, hopefully by July 25.
+We will call for a development freeze starting from July 19 until 1 to 5 are done, hopefully by July 25.
 Afterwards we'll ask all owners of feature branches to make step 6 and adapt their branches to the changes of this transition.
 Once step 6 is done for a branch, developers can continue with the development in their branch, possibly in both repositories.
 Step 7 will then be done subsequently, in preparation for the release of September 1st.
