@@ -20,7 +20,7 @@ Contains recently developed modules and module updates.
 * Add second-order sensitivity index plot.
 * Added methods hazard.concat (concatenate several hazard) and hazard.change_centroids (project the hazard onto new centroids).
 * Added method centroids.union (create the union of centroids).
-* Method centroids.append changed behaviour: rasters are transformed to points before appending and raster information is lost.
+* Centroids is now initiated with a geometry attribute with a default CRS (climada.util.constants.DEF_CRS)
 * ?
 
 **updated features**:
@@ -32,6 +32,7 @@ Contains recently developed modules and module updates.
    * climada.entity.exposures.litpop.gpw_population (<del>climada.entity.exposures.gpw_import</del>).
    * (Import calling sequences remain unchanged, e.g. `from climada.entity import litpop`.)
 * `yearsets` module: update of variable names; a sampling vector (2D array) replaced the sampling dictionary; the same event cannot occur more than once in the same year; the user can specify lam (the number of years around which the Poisson distribution is centered); simplification of the function `compute_imp_per_year` (<del>compute_annual_impacts</del>); simplification of wrapper functions (split into two wrapper functions depending on whether a `sampling_vect` needs to be generated or is provided)
+* Method centroids.append changed behaviour: rasters are transformed to points before appending and raster information is lost.
 
 **minor changes**:
 * Plots improved
