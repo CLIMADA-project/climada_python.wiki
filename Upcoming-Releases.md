@@ -17,7 +17,10 @@ Contains recently developed modules and module updates.
 * Reproject 2D np.ndarray to be aligned to a reference grid with `align_raster_data` in `util.coordinates`.
 * Mask array with given shapes with `mask_raster_with_geometry` in `util.coordinates`.
 * Tropical Cyclone random walk: Ability to use global,pre-calculated landfall decay parameters (`use_global_decay_params=True` in `calc_perturbed_trajectories`, set as default).
-* Add second-order sensitivity index plot
+* Add second-order sensitivity index plot.
+* Added methods hazard.concat (concatenate several hazard) and hazard.change_centroids (project the hazard onto new centroids).
+* Added method centroids.union (create the union of centroids).
+* Method centroids.append changed behaviour: rasters are transformed to points before appending and raster information is lost.
 * ?
 
 **updated features**:
