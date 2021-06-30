@@ -23,6 +23,7 @@ Contains recently developed modules and module updates.
 **updated features**:
 * `litpop`:
    * Code of `litpop` module has been completely revised and performance of `LitPop.set_*` methods improved,
+   * Parameter `res_km` no longer supported in `LitPop.set_*` methods, use `res_arcsec` instead with `1 km = ca. 30 arcsec`
    * climada.entity.exposures.litpop.litpop (<del>climada.entity.exposures.litpop</del>),
    * climada.entity.exposures.litpop.nightlight (<del>climada.entity.exposures.nightlight</del>),
    * climada.entity.exposures.litpop.gpw_population (<del>climada.entity.exposures.gpw_import</del>).
