@@ -1,6 +1,43 @@
 We will soon split the repository into two repositories: one that contains the core functionality and one where extensions of CLIMADA can be developed without interference with the essential parts. This would be "climada_petals".
 The idea is to have better control and higher standards on the core while there is the opportunity to explore and further develop its use and functionality range in a save but non-prohibitive environment.
 
+What goes where?
+================
+Basically core contains the essential modules and classes while petals hosts their specific implementations and extended functionalities.
+Some modules will eventually be present in both repositories, but with different scope.\
+These modules are designated to be moved to CLIMADA petals:
+```python
+climada,engine.supplychain
+climada.entity.exposures.black_marble
+climada.entity.exposures.crop_production
+climada.entity.exposures.gdp_asset
+climada.entity.exposures.open_street_map
+climada.entity.exposures.spam_agrar
+climada.entity.impact_funcs.drought
+climada.entity.impact_funcs.relative_crield.py
+climada.entity.impact_funcs.river_flood
+climada.entity.impact_funcs.storm_europe
+climada.hazard.drought
+climada.hazard.emulator
+climada.hazard.emulator.const
+climada.hazard.emulator.emulator
+climada.hazard.emulator.geo
+climada.hazard.emulator.random
+climada.hazard.emulator.stats
+climada.hazard.emulator.test
+climada.hazard.emulator.test.test_emulator
+climada.hazard.emulator.test.test_geo
+climada.hazard.emulator.test.test_random
+climada.hazard.emulator.test.test_stats
+climada.hazard.landslide
+climada.hazard.low_flow
+climada.hazard.relative_crield.py
+climada.hazard.river_flood
+climada.hazard.storm_europe
+climada.hazard.tc_rainfield
+climada.hazard.tc_surge_bathtub
+climada.hazard.tc_tracks_forecast
+```
 Transition plan
 ===============
 1. Create a clone of climada_python: climada_petals
