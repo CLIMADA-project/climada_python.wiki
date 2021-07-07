@@ -6,6 +6,9 @@ Contains recently developed modules and module updates.
 
 **changed environment**:
 * pycountry (<del>iso3166</del>)
+* peewee (new)
+* deprecation (new)
+* geopandas >=0.8 (<del>>=0.6,<0.9</del>)
 
 **new features**:
 * Select TC tracks from IBTrACS by genesis basin (`TCTracks.read_ibtracs_netcdf`).
@@ -21,7 +24,7 @@ Contains recently developed modules and module updates.
 * Added methods hazard.concat (concatenate several hazard) and hazard.change_centroids (project the hazard onto new centroids).
 * Added method centroids.union (create the union of centroids).
 * Centroids is now initiated with a geometry attribute with a default CRS (climada.util.constants.DEF_CRS)
-* ?
+* Added module `climada.util.api_client` containing a basic wrapper around the data API on [https://climada.ethz.ch](https://climada.ethz.ch/rest/docs#)
 
 **updated features**:
 * `litpop`:
@@ -33,6 +36,7 @@ Contains recently developed modules and module updates.
    * (Import calling sequences remain unchanged, e.g. `from climada.entity import litpop`.)
 * `yearsets` module: update of variable names; a sampling vector (2D array) replaced the sampling dictionary; the same event cannot occur more than once in the same year; the user can specify lam (the number of years around which the Poisson distribution is centered); simplification of the function `compute_imp_per_year` (<del>compute_annual_impacts</del>); simplification of wrapper functions (split into two wrapper functions depending on whether a `sampling_vect` needs to be generated or is provided)
 * Method centroids.append changed behaviour: rasters are transformed to points before appending and raster information is lost.
+* `geopandas` version 0.6 was abandanoned. It is now required to be 0.8 or higher. Direct assignment of the `crs` attribute in a `GeoDataFrame` or `Exposures` object is not possible anymore. Instead `set_crs` must be used.
 
 **minor changes**:
 * Plots improved
@@ -42,4 +46,4 @@ Contains recently developed modules and module updates.
 * Cutting off TC tracks moving outside of [-70,+70] degrees latitude in synthetic tracks.
 * Bug fixes to TC random walk (`calc_perturbed_trajectories`) related to landfall decay.
 * Improve plots in the uncertainty module.
-* ?
+* `Exposures` has a new method `set_gdf` that can be used to set the `GeoDataFrame` and update the `crs` at once.
