@@ -50,7 +50,8 @@ Contains recently developed modules and module updates.
    * the user can specify lam (the number of years around which the Poisson distribution is centered)
    * simplification of the function `compute_imp_per_year` (<del>compute_annual_impacts</del>)
    * simplification of wrapper functions (split into two wrapper functions depending on whether a `sampling_vect` needs to be generated or is provided)
-* Method centroids.append changed behaviour: rasters are transformed to points before appending and raster information is lost.
+* `centroids` module:
+   *Method `centroids.append` changed behaviour: rasters are transformed to points before appending and raster information is lost.
 
 **minor changes**:
 * Plots improved
