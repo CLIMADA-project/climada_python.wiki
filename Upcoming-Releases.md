@@ -27,6 +27,15 @@ Contains recently developed modules and module updates.
 * Added module `climada.util.api_client` containing a basic wrapper around the data API on [https://climada.ethz.ch](https://climada.ethz.ch/rest/docs#)
 
 **updated features**:
+* **Impact Function Naming Pattern Changed**\
+  The naming pattern for impact functions is now `impf_...` and not `if_...` anymore. These changes affect large parts of the code, notebooks and data files.\
+  Although we tried hard to keep backward compatibility, some user scripts and data files may need to be adapted.\
+  When updating an existing CLIMADA installation, it's suggested to run the following commands in a shell/terminal:
+  ```
+  conda update -n climada_env –f requirements/env_climada.yml
+  conda activate climada_env
+  python -c 'import climada; climad.setup_climada_data(reload=True)'
+  ```
 * `litpop`:
    * Code of `litpop` module has been completely revised and performance of `LitPop.set_*` methods improved,
    * Parameter `res_km` no longer supported in `LitPop.set_*` methods, use `res_arcsec` instead with `1 km = ca. 30 arcsec`
