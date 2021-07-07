@@ -36,14 +36,20 @@ Contains recently developed modules and module updates.
   conda activate climada_env
   python -c 'import climada; climad.setup_climada_data(reload=True)'
   ```
-* `litpop`:
+* `litpop` module:
    * Code of `litpop` module has been completely revised and performance of `LitPop.set_*` methods improved,
    * Parameter `res_km` no longer supported in `LitPop.set_*` methods, use `res_arcsec` instead with `1 km = ca. 30 arcsec`
    * climada.entity.exposures.litpop.litpop (<del>climada.entity.exposures.litpop</del>),
    * climada.entity.exposures.litpop.nightlight (<del>climada.entity.exposures.nightlight</del>),
    * climada.entity.exposures.litpop.gpw_population (<del>climada.entity.exposures.gpw_import</del>).
-   * (Import calling sequences remain unchanged, e.g. `from climada.entity import litpop`.)
-* `yearsets` module: update of variable names; a sampling vector (2D array) replaced the sampling dictionary; the same event cannot occur more than once in the same year; the user can specify lam (the number of years around which the Poisson distribution is centered); simplification of the function `compute_imp_per_year` (<del>compute_annual_impacts</del>); simplification of wrapper functions (split into two wrapper functions depending on whether a `sampling_vect` needs to be generated or is provided)
+   * Import calling sequences remain unchanged, e.g. `from climada.entity import litpop`.
+* `yearsets` module:
+   * update of variable names
+   * a sampling vector (2D array) replaced the sampling dictionary
+   * the same event cannot occur more than once in the same year
+   * the user can specify lam (the number of years around which the Poisson distribution is centered)
+   * simplification of the function `compute_imp_per_year` (<del>compute_annual_impacts</del>)
+   * simplification of wrapper functions (split into two wrapper functions depending on whether a `sampling_vect` needs to be generated or is provided)
 * Method centroids.append changed behaviour: rasters are transformed to points before appending and raster information is lost.
 
 **minor changes**:
