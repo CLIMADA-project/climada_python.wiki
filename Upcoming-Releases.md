@@ -34,7 +34,7 @@ Contains recently developed modules and module updates.
   ```
   conda update -n climada_env –f requirements/env_climada.yml
   conda activate climada_env
-  python -c 'import climada; climad.setup_climada_data(reload=True)'
+  python -c 'import climada; climada.setup_climada_data(reload=True)'
   ```
 * `litpop` module:
    * Code of `litpop` module has been completely revised and performance of `LitPop.set_*` methods improved,
