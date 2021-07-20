@@ -16,7 +16,6 @@ climada.entity.exposures.spam_agrar
 climada.entity.impact_funcs.drought
 climada.entity.impact_funcs.relative_crield.py
 climada.entity.impact_funcs.river_flood
-climada.entity.impact_funcs.storm_europe
 climada.hazard.drought
 climada.hazard.emulator
 climada.hazard.emulator.const
@@ -33,10 +32,10 @@ climada.hazard.landslide
 climada.hazard.low_flow
 climada.hazard.relative_crield.py
 climada.hazard.river_flood
-climada.hazard.storm_europe
 climada.hazard.tc_rainfield
 climada.hazard.tc_surge_bathtub
 climada.hazard.tc_tracks_forecast
+climada.hazard.wildfire
 ```
 Transition plan
 ===============
