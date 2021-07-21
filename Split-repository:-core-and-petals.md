@@ -30,7 +30,7 @@ climada.hazard.emulator.test.test_random
 climada.hazard.emulator.test.test_stats
 climada.hazard.landslide
 climada.hazard.low_flow
-climada.hazard.relative_crield.py
+climada.hazard.relative_cropyield.py
 climada.hazard.river_flood
 climada.hazard.tc_rainfield
 climada.hazard.tc_surge_bathtub
