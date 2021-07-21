@@ -32,7 +32,6 @@ climada.hazard.landslide
 climada.hazard.low_flow
 climada.hazard.relative_cropyield.py
 climada.hazard.river_flood
-climada.hazard.tc_clim_change
 climada.hazard.tc_rainfield
 climada.hazard.tc_surge_bathtub
 climada.hazard.tc_tracks_forecast
