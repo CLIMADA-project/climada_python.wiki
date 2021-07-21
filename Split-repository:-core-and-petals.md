@@ -14,7 +14,7 @@ climada.entity.exposures.gdp_asset
 climada.entity.exposures.open_street_map
 climada.entity.exposures.spam_agrar
 climada.entity.impact_funcs.drought
-climada.entity.impact_funcs.relative_crield.py
+climada.entity.impact_funcs.relative_cropield.py
 climada.entity.impact_funcs.river_flood
 climada.hazard.drought
 climada.hazard.emulator
