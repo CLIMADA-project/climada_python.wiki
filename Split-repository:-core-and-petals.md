@@ -1,5 +1,5 @@
 We will soon split the repository into two repositories: one that contains the core functionality and one where extensions of CLIMADA can be developed without interference with the essential parts. This would be "climada_petals".
-The idea is to have better control and higher standards on the core while there is the opportunity to explore and further develop its use and functionality range in a save but non-prohibitive environment.
+The idea is to have better control and higher standards on the core while there is the opportunity to explore and further develop its use and functionality range in a safe but non-prohibitive environment.
 
 What goes where?
 ================
