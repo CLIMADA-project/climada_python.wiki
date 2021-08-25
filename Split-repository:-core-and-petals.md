@@ -56,3 +56,12 @@ We will call for a development freeze starting from July 19 until 1 to 5 are don
 Afterwards we'll ask all owners of feature branches to make step 6 and adapt their branches to the changes of this transition.
 Once step 6 is done for a branch, developers can continue with the development in their branch, possibly in both repositories.
 Step 7 will then be done subsequently, in preparation for the release of September 1st.
+
+Transition Plan Update
+======================
+Steps 1-6 were done by end of July.
+Step 7 in more detail:
+- check each data file in the `data` directory and `climada_petals`/`climada_python`, whether it is used in both repositories\
+  remove unnecessary files
+- remove doc/guide files from climada_petals, overhaul guide_installation.ipynb
+- configure readthedocs properly for climada_petals (currently, as of August 25, the build is still failing)
