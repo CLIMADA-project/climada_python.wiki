@@ -61,7 +61,7 @@ Transition Plan Update
 ======================
 Steps 1-6 were done by end of July.
 Step 7 in more detail:
-- check each data file in the `data` directory and `climada_petals`/`climada_python`, whether it is used in both repositories\
+- check each data file in the `data` directory and `climada_petals`/`climada`, whether it is used in both repositories\
   remove unnecessary files
 - remove doc/guide files from climada_petals
 - overhaul guide_installation.ipynb
