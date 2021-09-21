@@ -14,4 +14,6 @@ Contains recently developed modules and module updates.
 * ?
 
 **minor changes**:
-* ?
+* litpop: fix of faulty shape handling for admin1 shapes with a hole (e.g. Brandenburg)
+* litpop: remove parameter `reproject_first` (and algorithms for `reproject_first=False` in `_get_litpop_single_polygon`)
+* litpop: minor improvements in readability and code efficiency, incl. better documentation
