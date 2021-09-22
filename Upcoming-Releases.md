@@ -1,8 +1,8 @@
-# v2.3.0
+# v3.0.0
 **due date**: 2021-10-01
 
 **description**:
-Contains recently developed modules and module updates.
+This is the first release where the CLIMADA sources have been devided into climada_python (core) and climada_petals (extensions).
 
 **changed environment**:
 * ?
@@ -11,7 +11,7 @@ Contains recently developed modules and module updates.
 * ?
 
 **updated features**:
-* ?
+* uncertainty_quantification: ?
 
 **minor changes**:
 * litpop: fix of faulty shape handling for admin1 shapes with a hole (e.g. Brandenburg)
