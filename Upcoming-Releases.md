@@ -12,6 +12,7 @@ This is the first release where the CLIMADA sources have been devided into clima
 
 **updated features**:
 * uncertainty_quantification: ?
+* ?
 
 **minor changes**:
 * litpop: fix of faulty shape handling for admin1 shapes with a hole (e.g. Brandenburg)
