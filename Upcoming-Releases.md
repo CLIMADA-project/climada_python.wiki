@@ -11,7 +11,7 @@ This is the first release where the CLIMADA sources have been devided into clima
 * ?
 
 **updated features**:
-* uncertainty_quantification: ?
+* uncertainty_quantification: a complete rewriting of the module and its API. Now it can do uncertainty and sensitivity analysis for impact and cost benefit. All the data is stored in a data class with pandas dataframes attributes. Several plotting methods have been added. Saving and loading from hdf5 files has been added.
 * ?
 
 **minor changes**:
