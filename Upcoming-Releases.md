@@ -18,4 +18,4 @@ This is the first release of the core package after CLIMADA sources have been de
 * **litpop**: fix of faulty shape handling for admin1 shapes with a hole (e.g. Brandenburg)
 * **litpop**: remove parameter `reproject_first` (and functionality for `reproject_first=False` in `_get_litpop_single_polygon`)
 * **litpop**: minor improvements in readability and code efficiency, incl. better documentation
-* **config**: the `setup_logging` function was removed from the module, to change the logging level `config.LOGGER.setLevel` can be used.
+* **config**: the `setup_logging` function was removed from the module, to change the logging level programmatically `config.LOGGER.setLevel` can be used.
