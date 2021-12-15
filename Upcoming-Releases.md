@@ -4,6 +4,10 @@
 
 **updated features**:
 * new function `get_admin1_geometries`: return GeoDataFrame with geometries of admin 1 regions within given countries.
+* 'set_' method deprecated. New methods 'from_'.
+* '+init CRS specs' deprecated.
+* Update uncertainty quantification module - nicer plots, addition of helper methods.
+* Rename uncertainty quantification module to ...
 
 <del>
 
