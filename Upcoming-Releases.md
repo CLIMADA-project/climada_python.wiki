@@ -7,7 +7,7 @@
 * '+init CRS specs' deprecated.
 * Update uncertainty quantification module - nicer plots, addition of helper methods.
 * Rename uncertainty quantification module to ...
-* data-api client refactored: method names changed, `list_data_type_infos` returns only data types with active datasets (data types with only test data are hidden), `list_dataset_infos` has a limit of returned datasets (default: 100), no concatenation of CLIMADA objects within `get_hazard` and `get_exposures` anymore.
+* data-api client refactored: method names changed, `list_data_type_infos` returns only data types with active datasets (data types with only test data are hidden), `list_dataset_infos` has a limit of returned datasets (default: 100), concatenation of CLIMADA objects was removed from `get_hazard` and `get_exposures`.
 
 <del>
 
