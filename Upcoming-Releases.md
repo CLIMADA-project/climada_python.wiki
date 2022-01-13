@@ -7,7 +7,7 @@
 * '+init CRS specs' deprecated.
 * Update uncertainty quantification module - nicer plots, addition of helper methods.
 * Rename uncertainty quantification module to ...
-* data-api client update
+* data-api client refactored: method names changed, `list_data_type_infos` returns only data types with active datasets
 
 <del>
 
