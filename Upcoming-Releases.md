@@ -18,6 +18,8 @@
   * renaming module from `uncertainty_quantification` to `unsequa`
   * updating of all plotting methods
   * addition of helper methods for the most common uncertainty input parameters for exposures, hazard, impact functions, entities, measures.
+* `hazard.select` works with `extent`.
+* addition of `hazard.select_tight` to reduce a hazard to a box around an `exposure`.
 
 <del>
 
