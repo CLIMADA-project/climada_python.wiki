@@ -5,12 +5,19 @@
 * new function `get_admin1_geometries`: return GeoDataFrame with geometries of admin 1 regions within given countries.
 * 'set_' method deprecated. New methods 'from_'.
 * '+init CRS specs' deprecated.
-* Update uncertainty quantification module - nicer plots, addition of helper methods.
-* Rename uncertainty quantification module to ...
 * data-api client refactored:
   * method names changed, `list_data_type_infos` returns only data types with active datasets (data types with only test data are hidden)
   * `list_dataset_infos` has a limit of returned datasets (default: 100)
   * concatenation of CLIMADA objects was removed from `get_hazard` and `get_exposures`
+* `util.interpolate`
+  * refactoring: the module `util.interpolate` was remove and the methods therein were refactored and integrated in `util.coordinates`.
+  * a new method `_nearest_neighbor_euclidean` was added to find nearest neighbors with a k-d tree using Euclidean metric.
+  * the default distance for `exposure.assign_centroids` was changed to `euclidean`. This is faster than `haversine` for (quasi-)gridded data but less accurate.
+* `TCTracks.from_ibtracs_netcdf`: now stores selected agency for each track variable
+* Uncertainty Quantification
+  * renaming module from `uncertainty_quantification` to `unsequa`
+  * updating of all plotting methods
+  * addition of helper methods for the most common uncertainty input parameters for exposures, hazard, impact functions, entities, measures.
 
 <del>
 
