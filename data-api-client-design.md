@@ -97,6 +97,7 @@ same as list_dataset_infos
 
 **arguments:**
 - hazard type (i.e., any data type from the 'hazard' data type group)
+- (target directory for file download)
 - arguments from `get_dataset_info` (without data type or data type group)
 
 **purpose:** search climada.ethz.ch for a matching hazard, download the file and read it into a `Hazard` object.
@@ -105,12 +106,15 @@ same as list_dataset_infos
 - used to include a concatenation of `Hazard` objects in case more than one dataset matches the requirements _and_ the concatenation is somehow supported (depending on the properties of the datasets). But in the current version concatenation must now be done outside of the `Client`.
 
 **suggestions:**
+- remove the target directory argument?
 
 ## get_exposures
 **returns:** an `Exposures` object
 
 **arguments:**
 - exposures type (i.e., any data type from the 'exposures' data type group)
+- (target directory for file download)
+- arguments from `get_dataset_info` (without data type or data type group)
 
 **purpose:** search climada.ethz.ch for a matching hazard, download the file and read it into a `Hazard` object.
 
@@ -118,4 +122,22 @@ same as list_dataset_infos
 - used to include a concatenation of `Exposures` objects in case more than one dataset matches the requirements. But in the current version concatenation must now be done outside of the `Client`.
 
 **suggestions:**
+- remove the target directory argument?
+
+## get_litpop_default
+**returns:** a `Litpop` object
+
+**arguments:**
+- country
+- (target directory for file download)
+
+**purpose:** get the global or country litpop exposures object with fin_mode 'pc' and exponents '(1,1)'
+
+**comments:**
+- the method itself is carrier of default values for litpop exposures. That is a bit odd.
+
+**suggestions:**
+- move the default values to the config file?
+- introduce default values for all data types, not just litpop? In this case augment `get_exposures` and `get_hazard` with default handling.
+  Which would be more comfortable for the user than getting error messages about ambiguous queries too.
 
