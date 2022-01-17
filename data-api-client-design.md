@@ -187,7 +187,7 @@ same as list_dataset_infos
 - the method itself is carrier of default values for litpop exposures. That is a bit odd.
 
 **suggestions:**
-- move the default values to the config file?
+- move the default values to the config file
 - introduce default values for all data types, not just litpop? In this case augment `get_exposures` and `get_hazard` with default handling.
   Which would be more comfortable for the user than getting error messages about ambiguous queries too.
 
