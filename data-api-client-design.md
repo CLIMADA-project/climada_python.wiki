@@ -18,7 +18,7 @@ only datatype and group
 ... plus status, description and properties
 
 ## DatasetInfo
-- datatype, name and version (unique in the db)
+- datatype (`DataTypeShortInfo`), name and version (unique in the db)
 - status, activation date and expiration date
 - uuid
 - description, doi and license
