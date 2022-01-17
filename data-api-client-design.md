@@ -63,15 +63,22 @@ only datatype and group
 - remove the method and add an optional parameter to list_data_type_infos.
 
 ## get_properties_datatype
-**returns:**
+**returns:** a dataframe of property values
 
 **arguments:**
+- data type
+- fixed properties
+- limit of row numbers
 
-**purpose:**
+**purpose:** show properties of a given datatype and a selection of possible values, in order to make meaningful queries
 
 **coments:**
+- returning a data frame is somewhat misleading as the data is really a dictionary of independent ans differently sized arrays.
 
 **suggestions:**
+- remove the row number limitation argument as it is just repainting `.head`
+- return a data frame with three columns : property name, property value, number of occurrences
+- make it fast (involves server side extension)
 
 
 ## list_dataset_infos
