@@ -14,7 +14,9 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 ## DataTypeEssentials
 
 
-## DataType
+## DataTypeInfo
+
+## DatasetInfo
 
 
 # Methods
