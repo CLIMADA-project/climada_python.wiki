@@ -55,4 +55,13 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 **purpose:**
 
 **considerations:**
+
 ## get_exposures
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**considerations:**
+
