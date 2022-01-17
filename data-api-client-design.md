@@ -11,18 +11,30 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 
 # Classes
 
-## DataTypeEssentials
-
+## DataTypeShortInfo
+only datatype and group
 
 ## DataTypeInfo
+... plus status, description and properties
 
 ## DatasetInfo
+- datatype, name and version (unique in the db)
+- status, activation date and expiration date
+- uuid
+- description, doi and license
+- files (FileInfo)
+- properties ("name", "value" pairs)
+
+## FileInfo
+- dataset uuid and file name (unique in the db)
+- format, size and checksum
+- url
 
 
 # Methods
 
 ## list_data_type_infos
-**returns:** a list of `DataTypeEssentials` objects
+**returns:** a list of `DataTypeInfo` objects
 
 **arguments:**
 - data type group (`exposures`, `hazard`, `impact_func`)
@@ -44,11 +56,11 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 
 **comments:**
 - used to be `get_data_type`
-- why another method and not just including the additional information in `list_data_type_infos`:\
-  (depending on the implementation and the number of datasets) collecting properties can be time consuming \
-  providing unwanted information may be annoying (especially when it takes a long time to get the answer).
+- used to be more useful when collecting data type properties was expensive, and `list_data_type_infos` skipped it.\
+ with CLIMADA Data API 1.0 this is not the case anymore.
 
 **suggestions:**
+- remove the method and add an optional parameter to list_data_type_infos.
 
 ## list_dataset_infos
 **returns:** a list of `DatasetInfo` objects
