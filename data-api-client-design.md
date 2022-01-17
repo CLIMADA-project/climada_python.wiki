@@ -136,10 +136,19 @@ same as list_dataset_infos
 
 **purpose:** downloads a single file from a dataset to the given target destination, checking success and retrying in case of failure
 
-**coments:** used in `download_dataset`, `to_hazard` and `to_exposures`. In the latter two mainly to allow target destination and skip downloads of non-hdf5 files which is a hypothetical use case.
+**comments:** used in `download_dataset`, `to_hazard` and `to_exposures`. In the latter two mainly to allow target destination and skip downloads of non-hdf5 files which is a hypothetical use case.
 
 **suggestions:**
 - turn it into a private method
+
+
+## purge cache
+**arguments:**
+- target destination
+
+**purpose:** remove inconsistent download pathes from the cache db
+
+**suggestions:**
 
 
 ## get_hazard
@@ -191,3 +200,32 @@ same as list_dataset_infos
 - introduce default values for all data types, not just litpop? In this case augment `get_exposures` and `get_hazard` with default handling.
   Which would be more comfortable for the user than getting error messages about ambiguous queries too.
 
+
+## to_hazard
+**returns:** a `Hazard` object
+
+**arguments:**
+- data set
+- (target dir)
+
+**purpose:** used in `get_hazard`
+
+**comments:**
+
+**suggestions:**
+- make it private
+
+
+## to_exposures
+**returns:** an `Exposures` object
+
+**arguments:**
+- data set
+- (target dir)
+
+**purpose:** used in `get_exposures`
+
+**comments:**
+
+**suggestions:**
+- make it private
