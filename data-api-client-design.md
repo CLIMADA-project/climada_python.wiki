@@ -62,6 +62,18 @@ only datatype and group
 **suggestions:**
 - remove the method and add an optional parameter to list_data_type_infos.
 
+## get_properties_datatype
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**coments:**
+
+**suggestions:**
+
+
 ## list_dataset_infos
 **returns:** a list of `DatasetInfo` objects
 
@@ -92,6 +104,44 @@ same as list_dataset_infos
 
 **suggestions:**
 
+
+## download_dataset
+**returns:** the path of the target directory and the downloaded files
+
+**arguments:**
+- dataset
+- target directory, default: SYSTEM_DIR from config
+- organize path hirarchically? 'data group type'/'data type'/'dataset name'/'version', default: yes
+- consistency check method, default: compare sizes
+
+**purpose:** download the whole data set (all files) into the given target directory - or just point to the files if they have been downloaded before
+
+**comments:**
+- the default check is perhaps too optimistic. In case of a mischievous replacing of files on the server a more thorough check (md5) could increase security.
+
+**suggestions:**
+- remove optional arguments?
+- return files only without target directory
+
+
+## download_file
+**returns:**
+- path
+
+**arguments:**
+- FileInfo
+- target directory
+- consistency check
+- number of retries
+
+**purpose:** downloads a single file from a dataset to the given target destination, checking success and retrying in case of failure
+
+**coments:** used in `download_dataset`, `to_hazard` and `to_exposures`. In the latter two mainly to allow target destination and skip downloads of non-hdf5 files which is a hypothetical use case.
+
+**suggestions:**
+- turn it into a private method
+
+
 ## get_hazard
 **returns:** a `Hazard` object
 
@@ -106,7 +156,7 @@ same as list_dataset_infos
 - used to include a concatenation of `Hazard` objects in case more than one dataset matches the requirements _and_ the concatenation is somehow supported (depending on the properties of the datasets). But in the current version concatenation must now be done outside of the `Client`.
 
 **suggestions:**
-- remove the target directory argument?
+- remove the target directory argument and use `download_dataset` instead of `download_file`
 
 ## get_exposures
 **returns:** an `Exposures` object
@@ -122,7 +172,7 @@ same as list_dataset_infos
 - used to include a concatenation of `Exposures` objects in case more than one dataset matches the requirements. But in the current version concatenation must now be done outside of the `Client`.
 
 **suggestions:**
-- remove the target directory argument?
+- remove the target directory argument and use `download_dataset` instead of `download_file`
 
 ## get_litpop_default
 **returns:** a `Litpop` object
