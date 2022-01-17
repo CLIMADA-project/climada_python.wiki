@@ -10,4 +10,49 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 
 # Methods
 
-- ...
+## list_data_type_infos
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**considerations:**
+
+
+## get_data_type_info
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**considerations:**
+
+## list_dataset_infos
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**considerations:**
+
+## get_dataset_info
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**considerations:**
+
+## get_hazard
+**returns:**
+
+**arguments:**
+
+**purpose:**
+
+**considerations:**
+## get_exposures
