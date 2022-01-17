@@ -29,8 +29,10 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 
 **purpose:** show what kind of datasets are available from climada.ethz.ch
 
-**considerations:** used to be `get_datatypes`
+**comments:**
+- used to be `get_datatypes`
 
+**suggestions:**
 
 ## get_data_type_info
 **returns:** a `DataTypeInfo` object
@@ -38,44 +40,70 @@ The implemented methods are supposed to be as natural as possible and hiding awa
 **arguments:**
 - data type name
 
-**purpose:** give additional information about a particular data type, its description and the properties (mandatory and optional) of datasets from this type.
+**purpose:** give additional information about a data type: mandatory and optional properties of datasets from this type.
 
-**considerations:** why another method and not just including the additional information in `list_data_type_infos`: \
-  (depending on the implementation and the number of datasets) collecting properties can be time consuming and providing unwanted information may be annoying, especially when it takes a long time to get the answer.
+**comments:**
+- used to be `get_data_type`
+- why another method and not just including the additional information in `list_data_type_infos`:\
+  (depending on the implementation and the number of datasets) collecting properties can be time consuming \
+  providing unwanted information may be annoying (especially when it takes a long time to get the answer).
+
+**suggestions:**
 
 ## list_dataset_infos
-**returns:**
+**returns:** a list of `DatasetInfo` objects
 
 **arguments:**
+- data type
+- a dictionary of properties
+- dataset status
 
 **purpose:**
+query climada.ethz.ch for datasets matching given arguments
 
-**considerations:**
+**comments:**
+- used to be `get_datasets`
+
+**suggestions:**
 
 ## get_dataset_info
-**returns:**
+**returns:** a single `DatasetInfo` object
 
 **arguments:**
+same as list_dataset_infos
 
-**purpose:**
+**purpose:** same as `list_dataset_info` - _but_ raise a descriptive exception if the result of the query doesn't yield _exactly 1_ dataset.
 
-**considerations:**
+**comments:**
+- used to be `get_dataset`
+- is somewhat superfluous. However the method may be used within `get_hazard` and `get_exposures` and there it may provide easy to understand feedback if a query is ambiguous or contradictory.
+
+**suggestions:**
 
 ## get_hazard
-**returns:**
+**returns:** a `Hazard` object
 
 **arguments:**
+- hazard type (i.e., any data type from the 'hazard' data type group)
+- arguments from `get_dataset_info` (without data type or data type group)
 
-**purpose:**
+**purpose:** search climada.ethz.ch for a matching hazard, download the file and read it into a `Hazard` object.
 
-**considerations:**
+**comments:**
+- used to include a concatenation of `Hazard` objects in case more than one dataset matches the requirements _and_ the concatenation is somehow supported (depending on the properties of the datasets). But in the current version concatenation must now be done outside of the `Client`.
+
+**suggestions:**
 
 ## get_exposures
-**returns:**
+**returns:** an `Exposures` object
 
 **arguments:**
+- exposures type (i.e., any data type from the 'exposures' data type group)
 
-**purpose:**
+**purpose:** search climada.ethz.ch for a matching hazard, download the file and read it into a `Hazard` object.
 
-**considerations:**
+**comments:**
+- used to include a concatenation of `Exposures` objects in case more than one dataset matches the requirements. But in the current version concatenation must now be done outside of the `Client`.
+
+**suggestions:**
 
