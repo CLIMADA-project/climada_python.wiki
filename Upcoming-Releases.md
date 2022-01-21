@@ -1,5 +1,6 @@
-# new release
-**due date**: 2022-01-??
+# v3.1.0
+**due date**: 2022-01-31
+**code freeze**: 2022-01-25
 
 **updated features**:
 * new function `get_admin1_geometries`: return GeoDataFrame with geometries of admin 1 regions within given countries.
