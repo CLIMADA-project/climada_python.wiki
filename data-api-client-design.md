@@ -109,9 +109,11 @@ same as list_dataset_infos
 **comments:**
 - used to be `get_dataset`
 - is somewhat superfluous. However the method may be used within `get_hazard` and `get_exposures` and there it may provide easy to understand feedback if a query is ambiguous or contradictory.
+- Naming is very confusing.
 
 **suggestions:**
-
+- Make a method that returns the relevant parameters for a user: the properties and higher-level values needed for the get_exposures, hazard, litpop etc. 
+- The method for the user should not return values such as the uuid or creation_date by default. There should be an extra method to get these 'metadata', or maybe the methods such as get_exposures or get_dataset should also return a summary of the metadata (such as climada version, creation date, etc...) together with the data. 
 
 ## download_dataset
 **returns:** the path of the target directory and the downloaded files
@@ -126,10 +128,12 @@ same as list_dataset_infos
 
 **comments:**
 - the default check is perhaps too optimistic. In case of a mischievous replacing of files on the server a more thorough check (md5) could increase security.
+- dataset is rather confusing when there is a single data file.
 
 **suggestions:**
 - remove optional arguments?
 - return files only without target directory
+
 
 
 ## download_file
