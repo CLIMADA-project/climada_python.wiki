@@ -112,7 +112,11 @@ same as list_dataset_infos
 - Naming is very confusing.
 
 **suggestions:**
-- Make a method that returns the relevant parameters for a user: the properties and higher-level values needed for the get_exposures, hazard, litpop etc. 
+- Make a method that returns the relevant parameters for a user: the properties and higher-level values needed for the get_exposures, hazard, litpop etc. Basically, more or less wrappers of something like 
+```
+list_data_type_infos_exposures = client.list_data_type_infos(data_type_group='exposures')
+set([data_type_info.data_type for data_type_info in list_data_type_infos_exposures])
+```
 - The method for the user should not return values such as the uuid or creation_date by default. There should be an extra method to get these 'metadata', or maybe the methods such as get_exposures or get_dataset should also return a summary of the metadata (such as climada version, creation date, etc...) together with the data. 
 
 ## download_dataset
