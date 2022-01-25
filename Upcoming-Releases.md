@@ -8,7 +8,6 @@
 * '+init CRS specs' deprecated.
 * data-api client refactored:
   * method names changed, `list_data_type_infos` returns only data types with active datasets (data types with only test data are hidden)
-  * `list_dataset_infos` has a limit of returned datasets (default: 100)
   * concatenation of CLIMADA objects was removed from `get_hazard` and `get_exposures`
 * `util.interpolate`
   * refactoring: the module `util.interpolate` was remove and the methods therein were refactored and integrated in `util.coordinates`.
