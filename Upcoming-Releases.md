@@ -21,7 +21,7 @@
   * addition of helper methods for the most common uncertainty input parameters for exposures, hazard, impact functions, entities, measures.
 * `hazard.select` works with `extent`.
 * addition of `hazard.select_tight` to reduce a hazard to a box around an `exposure`.
-* adaptations to [Natural Earth (v5.0.0)](https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.0.0) from 2021-12-08. The file format has changed and posed a problem to the `shapefile.Reader`, which was replaced by `shapereader.Reader`.\
+* adaptations to [Natural Earth (v5.0.0)](https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.0.0) from 2021-12-08. The file format has changed and posed a problem to the `shapefile.Reader`, which consequently was replaced by `shapereader.Reader`.\
   This may lead to a `KeyError 'GDP_MD'` in various places, e.g. `climada.util.finance.nat_earth_adm0`. To come over it, remove the cached Natural Earth files in `~/.local/share/cartopy/shapefiles/natural_earth/`.
 
 
