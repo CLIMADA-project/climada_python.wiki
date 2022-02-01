@@ -10,7 +10,7 @@
   * method names changed, `list_data_type_infos` returns only data types with active datasets (data types with only test data are hidden)
   * concatenation of CLIMADA objects was removed from `get_hazard` and `get_exposures`
 * `util.interpolate`
-  * refactoring: the module `util.interpolate` was remove and the methods therein were refactored and integrated in `util.coordinates`.
+  * refactoring: the module `util.interpolate` was removed and the methods therein were refactored and integrated in `util.coordinates`.
   * a new method `_nearest_neighbor_euclidean` was added to find nearest neighbors with a k-d tree using Euclidean metric.
   * the default distance for `exposure.assign_centroids` was changed to `euclidean`. This is faster than `haversine` for (quasi-)gridded data but less accurate.
 * `TCTracks.from_ibtracs_netcdf`: now stores selected agency for each track variable
