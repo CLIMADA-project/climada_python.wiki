@@ -2,6 +2,13 @@
 **due date**: 2022-01-31
 **code freeze**: 2022-01-25
 
+**changed environment**:
+* cartopy >= 0.20 <del>(0.18 - 0.19)</del>
+* cfgrib 0.9.7 - 0.9.9 <del>(>= 0.9.7)</del>
+* contextily 1.0 - 1.1 <del>(1.0)</del>
+* numba != 0.55.0
+* rasterio >= 1.2.7 <del>(1.1 - 1.2.6)</del>
+
 **updated features**:
 * new function `get_admin1_geometries`: return GeoDataFrame with geometries of admin 1 regions within given countries.
 * 'set_' method deprecated. New methods 'from_'.
