@@ -158,7 +158,7 @@ set([data_type_info.data_type for data_type_info in list_data_type_infos_exposur
 - turn it into a private method
 
 
-## purge cache
+## purge_cache
 **arguments:**
 - target destination
 
