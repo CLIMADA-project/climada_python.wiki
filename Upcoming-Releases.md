@@ -1,5 +1,5 @@
 # v3.2.0
-**due date**: 2022-06-01
+**due date**: 2022-06-01<br>
 **code freeze**: 2022-05-25
 
 **description**:
@@ -15,7 +15,7 @@
 <del>
 
 # v3.1.0
-**due date**: 2022-01-31
+**due date**: 2022-01-31<br>
 **code freeze**: 2022-01-25
 
 **changed environment**:
