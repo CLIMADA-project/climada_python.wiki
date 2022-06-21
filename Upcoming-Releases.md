@@ -8,6 +8,9 @@
 
 **new features**:
 
+- Warning class added. Allows creating warning maps from generic 2d-maps, or form Hazard or Impact objects.
+- Lines and polygons util function. Exposures with lines and/or polygons can be disaggregated to points, which can be used to compute impacts that can be reaggregated afterward.
+
 **updated features**:
 
 **minor changes**:
