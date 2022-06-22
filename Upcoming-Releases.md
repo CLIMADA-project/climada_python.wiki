@@ -12,8 +12,10 @@
 - Lines and polygons util function. Exposures with lines and/or polygons can be disaggregated to points, which can be used to compute impacts that can be reaggregated afterward.
 
 **updated features**:
+- Offline mode for API client enabled. Results from the CLIMADA data api can be cached and re-used later without internet connection.
 
 **minor changes**:
+- Most tutorials and guides have been overhauled and consolidated.
 
 <del>
 
