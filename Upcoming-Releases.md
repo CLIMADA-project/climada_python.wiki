@@ -16,6 +16,7 @@
 
 **minor changes**:
 - Most tutorials and guides have been overhauled and consolidated.
+- Updated API wrapper functions: get clearer error messages when data doesn't exist and added method to get the standard centroids to create new hazards.
 
 <del>
 
