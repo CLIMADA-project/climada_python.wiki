@@ -6,7 +6,7 @@
 | Thomas Röösli| <ul><li> extratropical cyclones / winter windstorm in Europe<br> <li> impact based warnings / impact forecast</ul>| ✅ |
 | Tobias Geiger| <ul><li> heat-related health impacts / mortality <br> <li> impact based warnings / impact forecast <br> <li> impact analysis tailored to Germany (Germany specific high-res exposure) </ul>|✅  |
 | Gabriela Aznar Siguan| <ul><li> core climada / tropical cyclones / bush fire <br> <li> economics of climate adaptation / impact based warnings <br> <li> impact analysis tailored to Switzerland </ul>|✅  |
-| Samuel Eberenz| <ul><li> regional tropical cyclone (TC) impact functions (calibration) <br> <li> agricultural drought: crop production exposure (CP) and relative cropyield hazard (RC) <br> <li> low flow / water scarcity hazard (LF) <br> <li> global LitPop asset exposures </ul>|✅  |
+| Samuel Eberenz| <ul><li> regional tropical cyclone (TC) impact functions (calibration) <br> <li> agricultural drought: crop production exposure (CP) and relative cropyield hazard (RC) <br> <li> low flow / water scarcity hazard (LF) <br> <li> global LitPop asset exposures </ul>|inactive  |
 | Inga Sauer| <ul><li> Flood (RF) / ISIMIP data input for river floods (improved in branch pik_merge) <br> <li> flood trend/estimation for regional past changes in flood risk </ul>|✅ |
 | Thomas Vogt| <ul><li> tropical cyclone (TC) surge hazard and impact function calibration <li> new data and models for storm surge modeling <li> global and future impacts of tropical cyclones under climate change </ul>|✅  |
 | Samuel Lüthi| <ul><li> Bush Fire <li> tropical cyclone (TC) impact function calibration </ul>| ✅ |
