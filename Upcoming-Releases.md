@@ -1,3 +1,24 @@
+# v3.3.0
+**due date**: 2023-??-??<br>
+**code freeze**: 2023-??-??
+
+**description**:
+
+**changed environment**:
+
+**new features**:
+- 
+
+**updated features**:
+- 
+
+**minor changes**:
+- 
+
+
+<del>
+
+
 # v3.2.0
 **due date**: 2022-07-01<br>
 **code freeze**: 2022-06-24
@@ -18,7 +39,6 @@
 - Most tutorials and guides have been overhauled and consolidated.
 - Updated API wrapper functions: get clearer error messages when data doesn't exist and added method to get the standard centroids to create new hazards.
 
-<del>
 
 # v3.1.0
 **due date**: 2022-01-31<br>
