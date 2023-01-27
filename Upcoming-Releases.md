@@ -16,7 +16,7 @@
 - 
 
 
-<del>
+
 
 
 # v3.2.0
@@ -45,11 +45,11 @@
 **code freeze**: 2022-01-25
 
 **changed environment**:
-* cartopy >= 0.20 <del>(0.18 - 0.19)</del>
-* cfgrib 0.9.7 - 0.9.9 <del>(>= 0.9.7)</del>
-* contextily 1.0 - 1.1 <del>(1.0)</del>
+* cartopy >= 0.20 (0.18 - 0.19)
+* cfgrib 0.9.7 - 0.9.9 (>= 0.9.7)
+* contextily 1.0 - 1.1 (1.0)
 * numba != 0.55.0
-* rasterio >= 1.2.7 <del>(1.1 - 1.2.6)</del>
+* rasterio >= 1.2.7 (1.1 - 1.2.6)
 
 **updated features**:
 * new function `get_admin1_geometries`: return GeoDataFrame with geometries of admin 1 regions within given countries.
@@ -94,4 +94,3 @@ This is the first release of the core package after CLIMADA sources have been de
 * **litpop**: remove parameter `reproject_first` (and functionality for `reproject_first=False` in `_get_litpop_single_polygon`)
 * **litpop**: minor improvements in readability and code efficiency, incl. better documentation
 * **config**: the `setup_logging` function was removed from the module, to change the logging level programmatically `config.LOGGER.setLevel` can be used.
-</del>
